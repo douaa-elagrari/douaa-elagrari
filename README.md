@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0a0b0f,55:1b2236,100:ff5b3a&text=Douaa%20Elagrari&fontColor=eeeae3&fontSize=54&fontAlignY=36&desc=AI%20%26%20Data%20Science%20Engineer%20%C2%B7%20ENSIA%2C%20Algiers&descAlignY=58&descSize=18" width="100%"/>
+# Douaa Elagrari
+
+**AI & Data Science Engineer · ENSIA, Algiers**
 
 <a href="https://douaaelagrari.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-douaaelagrari.vercel.app-ff5b3a?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0b0f"/></a>
 <a href="https://www.linkedin.com/in/douaa-elagrari-1163b6314"><img src="https://img.shields.io/badge/LinkedIn-Connect-8fb8ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0b0f"/></a>
@@ -13,29 +15,13 @@
 
 ### About me
 
-I'm an **AI & Data Science engineering student at ENSIA (Algiers)** who likes taking ideas all the way from a research model to a product people actually use.
+I'm an **AI & Data Science engineering student at ENSIA**, Algeria's National School of Artificial Intelligence, and I love building intelligent systems that leave the notebook and reach real people. What drives me is the full journey: understanding a messy real-world problem, designing the model, and shipping it as a product someone can actually use.
 
-- **Best Paper Award** at CCA'2026, after an oral presentation
-- **1st place** at the GDG on Campus ENSIA TechnoCraft hackathon (built in 36 hours)
-- Remote-sensing intern at the **Algerian Space Agency**, mapping vegetation recovery after wildfires
-- Led the multilingual **RAG assistant** of an enterprise HR platform serving 1,000+ employees
-- Team lead on industrial sensor data, where my team built the best model of three
-- Open to **international research and industry internships**
+My work spans **large language models and retrieval-augmented generation**, **graph neural networks**, **computer vision** and **Earth observation**. I've built multilingual assistants that understand Arabic, French and English, fine-tuned LLMs to summarise medical records without inventing a single fact, and designed graph models that forecast air pollution. Along the way I've worked with satellite imagery, payment data and noisy industrial sensors.
 
----
+I enjoy research as much as engineering. My work has been presented at international conferences, including a **Best Paper Award** at CCA'2026, and I like turning research ideas into clean, production-ready software, from FastAPI back ends to full-stack dashboards. I've also led teams on industry projects, won hackathons, mentored workshops, and founded my own app as a business.
 
-### Featured work
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[MedSum](https://github.com/douaa-elagrari/bilingual-medical-summariser_NLP)** | Full-stack clinical dashboard that turns French and Arabic medical records (typed or scanned) into a verified patient summary, with a source quoted for every fact | Fine-tuned Qwen · OCR · FastAPI |
-| **[PharmaChain](https://github.com/douaa-elagrari/PharmaChain-BlochainProject)** | Blockchain platform against counterfeit medicines, from manufacturer to patient, with QR verification | Solidity · Ethereum (Sepolia) · React |
-| **[SATIM Monitor](https://github.com/douaa-elagrari/TechnoCraft)** | Payment anomaly detection with explanations, 7-day forecasts and a SQL RAG assistant · *1st place* | Unsupervised ML · XAI · LangChain |
-| **[SafeWatch](https://github.com/douaa-elagrari/Safewatch-extension)** | Chrome extension that blocks harmful content from the network layer down, with on-device computer vision | TensorFlow.js · Manifest V3 |
-| **[Drone delivery](https://github.com/douaa-elagrari/Drone-Based-Delivery-Optimazation)** | Energy-aware routing for a drone fleet around no-fly zones | Operations research · Metaheuristics |
-| **[Home Hub](https://github.com/douaa-elagrari/home_hub)** | Offline-first marketplace app for home services, founded and pitched as a business | Flutter · Supabase |
-
-**Research:** *ChemWind-GNN*, a physics-informed graph neural network for PM2.5 and O₃ forecasting ([arXiv](https://arxiv.org/abs/2612.15849))
+I'm currently looking for **international research and industry internships** in AI and data science, especially in NLP, LLMs, graph learning and AI for science. If you're working on something ambitious, I'd love to talk.
 
 ---
 
@@ -105,8 +91,6 @@ I'm an **AI & Data Science engineering student at ENSIA (Algiers)** who likes ta
 <div align="center">
 
 **Arabic · French · English**
-
-*See everything, with the 3D version, at* **[douaaelagrari.vercel.app](https://douaaelagrari.vercel.app/)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:ff5b3a,45:1b2236,100:0a0b0f&section=footer" width="100%"/>
 
